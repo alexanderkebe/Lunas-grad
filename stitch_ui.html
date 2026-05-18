@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Graduation Celebration | Amani Al-Faisal</title>
+<!-- Google Fonts: Bodoni Moda & Hanken Grotesk -->
+<link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&amp;family=Hanken+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f3f3f3",
+                        "on-secondary": "#ffffff",
+                        "surface-tint": "#5e5e5e",
+                        "on-tertiary": "#ffffff",
+                        "surface-container": "#eeeeee",
+                        "on-tertiary-container": "#a08000",
+                        "on-secondary-container": "#fffbff",
+                        "tertiary": "#000000",
+                        "inverse-surface": "#2f3131",
+                        "primary-fixed-dim": "#c6c6c6",
+                        "on-surface-variant": "#4c4546",
+                        "on-error": "#ffffff",
+                        "primary": "#000000",
+                        "on-tertiary-fixed": "#241a00",
+                        "inverse-on-surface": "#f1f1f1",
+                        "background": "#f9f9f9",
+                        "surface-bright": "#f9f9f9",
+                        "surface": "#f9f9f9",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-container-high": "#e8e8e8",
+                        "surface-variant": "#e2e2e2",
+                        "on-secondary-fixed": "#410000",
+                        "on-background": "#1a1c1c",
+                        "secondary-fixed-dim": "#ffb4a8",
+                        "surface-dim": "#dadada",
+                        "inverse-primary": "#c6c6c6",
+                        "error-container": "#ffdad6",
+                        "surface-container-highest": "#e2e2e2",
+                        "on-error-container": "#93000a",
+                        "tertiary-container": "#241a00",
+                        "on-secondary-fixed-variant": "#930001",
+                        "primary-container": "#1b1b1b",
+                        "outline-variant": "#cfc4c5",
+                        "outline": "#7e7576",
+                        "on-primary-container": "#848484",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed-variant": "#474747",
+                        "on-primary": "#ffffff",
+                        "secondary": "#b7160d",
+                        "tertiary-fixed": "#ffe088",
+                        "on-tertiary-fixed-variant": "#574500",
+                        "secondary-fixed": "#ffdad4",
+                        "on-primary-fixed": "#1b1b1b",
+                        "tertiary-fixed-dim": "#e9c349",
+                        "on-surface": "#1a1c1c",
+                        "primary-fixed": "#e2e2e2",
+                        "gold": "#D4AF37"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "margin-mobile": "20px",
+                        "margin-desktop": "64px",
+                        "gutter": "24px",
+                        "container-max": "1440px",
+                        "unit": "8px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-md": ["Bodoni Moda"],
+                        "headline-lg-mobile": ["Bodoni Moda"],
+                        "label-md": ["Hanken Grotesk"],
+                        "headline-lg": ["Bodoni Moda"],
+                        "display-lg": ["Bodoni Moda"],
+                        "display-lg-mobile": ["Bodoni Moda"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-sm": ["Hanken Grotesk"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}],
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "500"}],
+                        "headline-lg-mobile": ["32px", {"lineHeight": "38px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.1em", "fontWeight": "600"}],
+                        "headline-lg": ["40px", {"lineHeight": "48px", "fontWeight": "600"}],
+                        "display-lg": ["72px", {"lineHeight": "80px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "display-lg-mobile": ["48px", {"lineHeight": "52px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "letterSpacing": "0.05em", "fontWeight": "500"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .accent-divider {
+            height: 1px;
+            background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+            width: 100%;
+            margin: 2rem 0;
+        }
+        .rsvp-card {
+            box-shadow: 0 20px 50px rgba(0,0,0,0.03);
+        }
+        .segmented-control input:checked + label {
+            background-color: black;
+            color: white;
+        }
+        .calendar-day.active {
+            background-color: #000;
+            color: #D4AF37;
+            font-weight: bold;
+            border-radius: 50%;
+        }
+        .timeline-line::before {
+            content: '';
+            position: absolute;
+            left: 0.75rem;
+            top: 0;
+            bottom: 0;
+            width: 1px;
+            background: #cfc4c5;
+        }
+    </style>
+</head>
+<body class="bg-surface font-body-md text-on-surface">
+<!-- Top Navigation -->
+<header class="bg-surface/80 backdrop-blur-md border-b border-outline-variant/30 full-width top-0 z-50 sticky shadow-sm">
+<div class="flex justify-between items-center px-margin-mobile md:px-gutter py-4 w-full max-w-container-max mx-auto">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="school">school</span>
+<span class="font-headline-md text-primary uppercase tracking-widest text-[16px]">Class of 2026</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="scale-95 active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-primary" data-icon="calendar_month">calendar_month</span>
+</button>
+</div>
+</div>
+</header>
+<main class="max-w-container-max mx-auto">
+<!-- 1. Hero Section -->
+<section class="relative w-full overflow-hidden">
+<div class="aspect-[4/5] md:aspect-[21/9] w-full relative">
+<img alt="Graduation Portrait" class="w-full h-full object-cover object-top" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBvknDn640MXIY3-nmdykFUiiPR8mEuRK-ElSrgZoTdIi2tXvcY9HANkfjtzpKps7OBTdsDhQ6GveXYLEQEAZ-H9QjlbMe3vhGBrVKgzqP9QDYr4-oC6Lnse2MJ6F5pTu469kGvz4Y4Wp3wXmwbAp51WIy-n7zjGOnvfBX_C5B78ED0oBa1xDHEfIaucie4vHfnZs8VhJ04yiyoOG3g01TT1D7sn2iJm7Veec8GwTWeRx_Mgx0MLSq3-aQNL8-ZwvlZO_vhCcIRWo"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-transparent"></div>
+</div>
+<div class="px-margin-mobile -mt-24 relative z-10 text-center max-w-3xl mx-auto">
+<p class="font-label-sm text-label-sm text-on-surface-variant uppercase mb-2 tracking-[0.2em]">The Honor of Your Presence</p>
+<h1 class="font-display-lg-mobile md:font-display-lg text-primary mb-4 leading-tight">
+                    Celebrate the Graduation of <span class="block italic font-normal text-gold">Amani Al-Faisal</span>
+</h1>
+<div class="accent-divider"></div>
+</div>
+</section>
+<!-- 2. Countdown Timer -->
+<section class="px-margin-mobile py-12 bg-black text-white">
+<div class="max-w-2xl mx-auto text-center">
+<h2 class="font-label-sm text-label-sm uppercase tracking-widest text-gold mb-8">Counting Down to the Big Day</h2>
+<div class="grid grid-cols-4 gap-4">
+<div class="flex flex-col">
+<span class="text-3xl md:text-5xl font-display-lg-mobile text-gold">24</span>
+<span class="text-[10px] uppercase tracking-widest opacity-60">Days</span>
+</div>
+<div class="flex flex-col">
+<span class="text-3xl md:text-5xl font-display-lg-mobile text-gold">08</span>
+<span class="text-[10px] uppercase tracking-widest opacity-60">Hours</span>
+</div>
+<div class="flex flex-col">
+<span class="text-3xl md:text-5xl font-display-lg-mobile text-gold">42</span>
+<span class="text-[10px] uppercase tracking-widest opacity-60">Minutes</span>
+</div>
+<div class="flex flex-col">
+<span class="text-3xl md:text-5xl font-display-lg-mobile text-gold">15</span>
+<span class="text-[10px] uppercase tracking-widest opacity-60">Seconds</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Calendar & Date Details -->
+<section class="px-margin-mobile py-20 bg-surface-container-lowest">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center max-w-4xl mx-auto">
+<div class="bg-white p-8 rounded-2xl shadow-xl border border-outline-variant/20">
+<div class="flex justify-between items-center mb-6">
+<h3 class="font-headline-md text-xl">June 2026</h3>
+<div class="flex gap-2">
+<span class="material-symbols-outlined text-on-surface-variant cursor-default">chevron_left</span>
+<span class="material-symbols-outlined text-on-surface-variant cursor-default">chevron_right</span>
+</div>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center text-xs font-label-sm uppercase mb-4">
+<span>S</span><span>M</span><span>T</span><span>W</span><span>T</span><span>F</span><span>S</span>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center font-body-md">
+<!-- Simplified Calendar Mockup -->
+<div class="p-2 opacity-20">31</div>
+<div class="p-2">1</div><div class="p-2">2</div><div class="p-2">3</div><div class="p-2">4</div><div class="p-2">5</div><div class="p-2">6</div>
+<div class="p-2">7</div><div class="p-2">8</div><div class="p-2">9</div><div class="p-2">10</div><div class="p-2">11</div><div class="p-2">12</div><div class="p-2">13</div>
+<div class="p-2">14</div><div class="p-2">15</div><div class="p-2">16</div><div class="p-2">17</div><div class="p-2">18</div><div class="p-2">19</div><div class="p-2">20</div>
+<div class="p-2">21</div><div class="p-2 calendar-day active">22</div><div class="p-2">23</div><div class="p-2">24</div><div class="p-2">25</div><div class="p-2">26</div><div class="p-2">27</div>
+<div class="p-2">28</div><div class="p-2">29</div><div class="p-2">30</div>
+</div>
+</div>
+<div class="space-y-6">
+<h2 class="font-headline-lg text-primary">Save the Date</h2>
+<p class="font-body-lg text-on-surface-variant leading-relaxed">
+                        Join us for an unforgettable evening as we celebrate this significant milestone in Amani's journey. Your presence would mean the world to us.
+                    </p>
+<div class="flex items-center gap-4 text-secondary">
+<span class="material-symbols-outlined" data-icon="location_on">location_on</span>
+<span class="font-label-md">The Grand Ballroom • 6:00 PM Sharp</span>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Timeline / Schedule -->
+<section class="px-margin-mobile py-20 bg-surface">
+<div class="max-w-xl mx-auto">
+<h2 class="font-headline-md text-center mb-16 underline decoration-gold underline-offset-8">Event Schedule</h2>
+<div class="relative timeline-line ml-4 md:ml-0">
+<!-- Item 1 -->
+<div class="relative pl-10 pb-12">
+<div class="absolute left-[0.25rem] top-1 w-4 h-4 bg-primary rounded-full border-4 border-surface shadow-[0_0_0_2px_#D4AF37]"></div>
+<span class="font-label-sm text-gold uppercase tracking-tighter">06:00 PM</span>
+<h4 class="font-headline-md text-lg mt-1">Arrival &amp; Welcome Drinks</h4>
+<p class="text-on-surface-variant text-sm mt-1">Guests arrive at the Grand Lobby for light refreshments.</p>
+</div>
+<!-- Item 2 -->
+<div class="relative pl-10 pb-12">
+<div class="absolute left-[0.25rem] top-1 w-4 h-4 bg-primary rounded-full border-4 border-surface shadow-[0_0_0_2px_#D4AF37]"></div>
+<span class="font-label-sm text-gold uppercase tracking-tighter">06:30 PM</span>
+<h4 class="font-headline-md text-lg mt-1">Commencement Ceremony</h4>
+<p class="text-on-surface-variant text-sm mt-1">Honoring the graduate with speeches and awards.</p>
+</div>
+<!-- Item 3 -->
+<div class="relative pl-10 pb-12">
+<div class="absolute left-[0.25rem] top-1 w-4 h-4 bg-primary rounded-full border-4 border-surface shadow-[0_0_0_2px_#D4AF37]"></div>
+<span class="font-label-sm text-gold uppercase tracking-tighter">07:30 PM</span>
+<h4 class="font-headline-md text-lg mt-1">Grand Banquet Dinner</h4>
+<p class="text-on-surface-variant text-sm mt-1">A curated three-course meal served in the Ballroom.</p>
+</div>
+<!-- Item 4 -->
+<div class="relative pl-10">
+<div class="absolute left-[0.25rem] top-1 w-4 h-4 bg-primary rounded-full border-4 border-surface shadow-[0_0_0_2px_#D4AF37]"></div>
+<span class="font-label-sm text-gold uppercase tracking-tighter">09:00 PM</span>
+<h4 class="font-headline-md text-lg mt-1">Celebration &amp; Dancing</h4>
+<p class="text-on-surface-variant text-sm mt-1">Music, photos, and making memories together.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 5. Gallery Section -->
+<section class="px-margin-mobile py-20">
+<h2 class="font-headline-md text-center mb-12">A Journey in Frames</h2>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="aspect-[3/4] overflow-hidden rounded-xl group relative">
+<img alt="Graduation Photo" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDxwaNALyXhCWrre32WO8StRTPrhMUArMl-WfZw1-jxtNojUftpzxqISgjTeRTDvg3mK3PxF9SwTJWSJG4d2qMn-GCZStAv3q_v6WGvDLIDBs_b2Wbz5M8lAaWIPX_i14I02RyK72YHywiAAvee8c8yB-Kf9aORqbgwUSwl0rszS3OYMWivPF3obqw1s2cXWsAXG1UQj-DNqJfwk-8BEt2cYf6BcinA21T3CnRSbN7CVzKR3wIvJ4Hzrwx3xk3X_8aTf2VcQn6uWGk"/>
+</div>
+<div class="aspect-[3/4] overflow-hidden rounded-xl group relative mt-8 md:mt-12">
+<img alt="Graduation Photo" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYeXhMCkOSF6dJvwSZaY8lY_qW1A13cCftSlJQUJ65NTkp7DxCvv4LR7iVADlGLVspUsms7i8n_BZ9fS1cWcBpAkS_9PrdX9nGjKqjNHuk_YVyTXdG6HTv_U23FG7PShxceBJ48N48nBRhj23qXse510GfaEoHGiTX7y0FLF7CCwiVpXt7iTT2Cpxuvom49V3DfNd8HQSI9hK4JL9U0PQvBBBj_ad46Y6aVZYIA-S-URdadHX9HXk1ezMA6--m1q7fbnP36AGisvg"/>
+</div>
+<div class="aspect-[3/4] overflow-hidden rounded-xl group relative">
+<img alt="Graduation Photo" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBVJdtMiRnInEuGwazeEwTQuZbFtMv3lsiZ0SuxLIPAoG2m4zKmW-RlL8A0j2nzNy90KQjN5Yik-uJhYiaT7z1YZHYGTo3ifPxjcolZFkHkyLdNwFCVPzqJDLEninwIUpn0S9gq7ro36H0qqJquE55ON89odmKXFM7fV-v4DvrRDfpcajBvmJ9g2kk67x-qWbkHZ63odLgPoi0qP7YN0ro8ZVoM-8o_5Q1FwaHWkC8wx4Riw3uiIzW8cpUHipIlvXThJdmljZDoYwQ"/>
+</div>
+<div class="aspect-[3/4] overflow-hidden rounded-xl group relative mt-8 md:mt-12">
+<img alt="Graduation Photo" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBvknDn640MXIY3-nmdykFUiiPR8mEuRK-ElSrgZoTdIi2tXvcY9HANkfjtzpKps7OBTdsDhQ6GveXYLEQEAZ-H9QjlbMe3vhGBrVKgzqP9QDYr4-oC6Lnse2MJ6F5pTu469kGvz4Y4Wp3wXmwbAp51WIy-n7zjGOnvfBX_C5B78ED0oBa1xDHEfIaucie4vHfnZs8VhJ04yiyoOG3g01TT1D7sn2iJm7Veec8GwTWeRx_Mgx0MLSq3-aQNL8-ZwvlZO_vhCcIRWo"/>
+</div>
+</div>
+</section>
+<!-- 6. RSVP Form Section -->
+<section class="px-margin-mobile py-20 bg-surface-container-low" id="rsvp">
+<div class="rsvp-card bg-surface-container-lowest rounded-2xl p-8 md:p-16 max-w-2xl mx-auto border border-outline-variant/20 relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-secondary/5 rounded-full blur-3xl -mr-16 -mt-16"></div>
+<header class="text-center mb-12">
+<h2 class="font-headline-md text-headline-md text-primary mb-2">Kindly Respond</h2>
+<p class="font-body-md text-on-surface-variant">Please RSVP by June 10th to confirm your seat.</p>
+</header>
+<form class="space-y-8" onsubmit="event.preventDefault(); alert('Thank you! Your RSVP has been received.');">
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase" for="fullname">Full Name</label>
+<input class="w-full bg-surface-container-low border-0 border-b border-outline-variant focus:ring-0 focus:border-primary transition-all duration-300 py-3 rounded-lg px-4 font-body-md" id="fullname" placeholder="Enter your name" required="" type="text"/>
+</div>
+<div class="space-y-3">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase">Will you be joining us?</label>
+<div class="segmented-control flex gap-2 p-1 bg-surface-container-low rounded-xl">
+<div class="flex-1">
+<input checked="" class="hidden" id="attend" name="joining" type="radio"/>
+<label class="block text-center py-3 rounded-lg cursor-pointer font-label-md text-label-md transition-all duration-300" for="attend">
+                                    Happily Attend
+                                </label>
+</div>
+<div class="flex-1">
+<input class="hidden" id="decline" name="joining" type="radio"/>
+<label class="block text-center py-3 rounded-lg cursor-pointer font-label-md text-label-md transition-all duration-300" for="decline">
+                                    Regretfully Decline
+                                </label>
+</div>
+</div>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase" for="guests">Number of Guests</label>
+<select class="w-full bg-surface-container-low border-0 border-b border-outline-variant focus:ring-0 focus:border-primary py-3 rounded-lg px-4 font-body-md" id="guests">
+<option>1 (Just Me)</option>
+<option>2 (Plus One)</option>
+<option>3</option>
+<option>4</option>
+</select>
+</div>
+<div class="space-y-2">
+<label class="font-label-sm text-label-sm text-on-surface-variant uppercase" for="dietary">Dietary Requirements</label>
+<textarea class="w-full bg-surface-container-low border-0 border-b border-outline-variant focus:ring-0 focus:border-primary transition-all duration-300 py-3 rounded-lg px-4 font-body-md resize-none" id="dietary" placeholder="Allergies, vegetarian, etc." rows="3"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-5 rounded-lg font-label-md text-label-md uppercase tracking-widest hover:bg-secondary transition-all duration-300 transform active:scale-95 shadow-xl shadow-black/10" type="submit">
+                        Send RSVP
+                    </button>
+</form>
+</div>
+</section>
+<!-- 7. Map / Location Directions -->
+<section class="px-margin-mobile py-20">
+<div class="max-w-4xl mx-auto rounded-2xl overflow-hidden shadow-lg border border-outline-variant/30">
+<div class="h-64 bg-surface-container-high flex items-center justify-center relative overflow-hidden">
+<!-- Map Placeholder Image Style -->
+<div class="absolute inset-0 opacity-20 bg-[radial-gradient(circle_at_center,_#000_1px,_transparent_1px)] [background-size:20px_20px]"></div>
+<div class="relative text-center px-4">
+<span class="material-symbols-outlined text-4xl text-secondary mb-4" data-icon="pin_drop">pin_drop</span>
+<h3 class="font-headline-md text-xl mb-1">The Grand Ballroom</h3>
+<p class="text-on-surface-variant text-sm mb-6">Downtown Plaza, Level 4, Main District</p>
+<button class="bg-primary text-white px-8 py-3 rounded-full font-label-sm uppercase tracking-widest flex items-center gap-2 mx-auto hover:bg-secondary transition-colors">
+<span class="material-symbols-outlined text-[18px]">directions</span>
+                            Get Directions
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<!-- 8. Digital Invitation -->
+<section class="px-margin-mobile py-20 bg-primary text-white">
+<div class="max-w-xl mx-auto text-center">
+<div class="border-2 border-gold/30 p-12 rounded-lg relative">
+<div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-primary px-4">
+<span class="material-symbols-outlined text-gold" data-icon="star">star</span>
+</div>
+<h2 class="font-display-lg-mobile text-3xl mb-6">Premium Digital Invite</h2>
+<p class="font-body-md opacity-70 mb-10 italic">Keep a piece of this memory with you. Download our specially designed digital invitation card.</p>
+<button class="border border-gold text-gold hover:bg-gold hover:text-primary transition-all duration-300 px-10 py-4 rounded-lg font-label-md uppercase tracking-[0.2em]">
+                        Download Digital Invitation
+                    </button>
+</div>
+</div>
+</section>
+<!-- 9. Gift List -->
+<section class="px-margin-mobile py-20">
+<div class="max-w-2xl mx-auto text-center">
+<span class="material-symbols-outlined text-secondary text-4xl mb-4" data-icon="featured_seasonal_and_gifts">featured_seasonal_and_gifts</span>
+<h2 class="font-headline-lg mb-6">Registry &amp; Gifts</h2>
+<p class="font-body-lg text-on-surface-variant mb-12">Your presence at our celebration is the greatest gift of all. However, if you wish to honor the graduate with a gift, please find our preferences below.</p>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="p-8 border border-outline-variant/30 rounded-xl hover:border-gold transition-colors text-left">
+<h4 class="font-label-md uppercase mb-2">Honeyfund</h4>
+<p class="text-sm text-on-surface-variant mb-4">Contributing towards Amani's post-grad adventures and travels.</p>
+<a class="text-gold font-label-sm border-b border-gold pb-1" href="#">View Registry</a>
+</div>
+<div class="p-8 border border-outline-variant/30 rounded-xl hover:border-gold transition-colors text-left">
+<h4 class="font-label-md uppercase mb-2">Amazon Registry</h4>
+<p class="text-sm text-on-surface-variant mb-4">A collection of essentials for her next big career step.</p>
+<a class="text-gold font-label-sm border-b border-gold pb-1" href="#">View Registry</a>
+</div>
+</div>
+</div>
+</section>
+<!-- 10. Telegram Bot Integration -->
+<section class="px-margin-mobile py-20 bg-surface-container-lowest">
+<div class="max-w-3xl mx-auto bg-gradient-to-br from-surface-container-low to-surface-container-high p-10 md:p-16 rounded-3xl flex flex-col md:flex-row items-center gap-10">
+<div class="w-24 h-24 bg-[#0088cc] rounded-2xl flex items-center justify-center shadow-lg shadow-[#0088cc]/20">
+<svg class="w-12 h-12 text-white" fill="currentColor" viewbox="0 0 24 24"><path d="M11.944 0C5.352 0 0 5.352 0 11.944c0 6.592 5.352 11.944 11.944 11.944 6.592 0 11.944-5.352 11.944-11.944C23.888 5.352 18.536 0 11.944 0zm5.111 8.333l-1.63 7.68c-.12.54-.44.67-.89.42l-2.48-1.82-1.2 1.15c-.13.13-.24.24-.5.24l.18-2.54 4.63-4.19c.2-.18-.04-.28-.31-.11l-5.71 3.6-2.46-.77c-.54-.17-.55-.54.11-.8l9.61-3.71c.44-.16.83.11.66.85z"></path></svg>
+</div>
+<div class="flex-1 text-center md:text-left">
+<h3 class="font-headline-md text-2xl mb-3">Live Updates via Telegram</h3>
+<p class="text-on-surface-variant mb-8">Join our event bot to receive live photo uploads, parking info, and real-time announcements on the day of the event.</p>
+<a class="inline-block bg-[#0088cc] text-white px-10 py-4 rounded-full font-label-md uppercase tracking-widest hover:brightness-110 transition-all shadow-lg shadow-[#0088cc]/30" href="#">
+                        Join the Event Bot
+                    </a>
+</div>
+</div>
+</section>
+<!-- Aesthetic Closure -->
+<section class="text-center py-20 px-margin-mobile">
+<div class="max-w-md mx-auto opacity-70">
+<span class="material-symbols-outlined text-gold" data-icon="auto_awesome">auto_awesome</span>
+<p class="font-body-md mt-4 italic text-primary">"The future belongs to those who believe in the beauty of their dreams."</p>
+<div class="mt-8 flex justify-center gap-4">
+<div class="w-8 h-[1px] bg-outline-variant"></div>
+<div class="w-2 h-2 bg-gold rounded-full"></div>
+<div class="w-8 h-[1px] bg-outline-variant"></div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="bg-surface-container-low full-width py-20 border-t border-outline-variant/20">
+<div class="flex flex-col md:flex-row justify-between items-center gap-8 px-margin-mobile md:px-gutter max-w-container-max mx-auto">
+<div class="flex flex-col items-center md:items-start gap-2">
+<span class="font-headline-md text-[18px] uppercase tracking-widest text-primary">Amani's Graduation</span>
+<p class="font-body-md text-on-surface-variant opacity-80">© 2026 Celebration. All rights reserved.</p>
+</div>
+<nav class="flex flex-wrap justify-center gap-8">
+<a class="font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-gold transition-all duration-200" href="#">Contact Host</a>
+<a class="font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-gold transition-all duration-200" href="#">Event Location</a>
+<a class="font-label-sm uppercase tracking-wider text-on-surface-variant hover:text-gold transition-all duration-200" href="#">Privacy Policy</a>
+</nav>
+</div>
+</footer>
+<script>
+        // Micro-interaction for segmented control
+        const labels = document.querySelectorAll('.segmented-control label');
+        labels.forEach(label => {
+            label.addEventListener('click', () => {
+                // Style handled by basic input:checked + label logic in CSS.
+            });
+        });
+
+        // Soft reveal animation on scroll
+        const observerOptions = {
+            threshold: 0.1
+        };
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('opacity-100', 'translate-y-0');
+                    entry.target.classList.remove('opacity-0', 'translate-y-8');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('section, .rsvp-card').forEach(el => {
+            el.classList.add('transition-all', 'duration-1000', 'opacity-0', 'translate-y-8');
+            observer.observe(el);
+        });
+    </script>
+</body></html>

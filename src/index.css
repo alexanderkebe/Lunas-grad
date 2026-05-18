@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  .material-symbols-outlined {
+    font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+    display: inline-block;
+    vertical-align: middle;
+  }
+}
+
+@keyframes swipe {
+  0% { transform: translateY(10px); opacity: 0; }
+  40% { opacity: 1; }
+  100% { transform: translateY(-20px); opacity: 0; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+@layer utilities {
+  .accent-divider {
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #D4AF37, transparent);
+    width: 100%;
+    margin: 2rem 0;
+  }
+
+  .rsvp-card {
+    box-shadow: 0 20px 50px rgba(0,0,0,0.03);
+  }
+
+  .segmented-control input:checked + label {
+    background-color: black;
+    color: white;
+  }
+
+  .calendar-day.active {
+    background-color: #000;
+    color: #D4AF37;
+    font-weight: bold;
+    border-radius: 50%;
+  }
+
+  .timeline-line::before {
+    content: '';
+    position: absolute;
+    left: 0.75rem;
+    top: 0;
+    bottom: 0;
+    width: 1px;
+    background: #cfc4c5;
+  }
+}
