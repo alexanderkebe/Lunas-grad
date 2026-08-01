@@ -60,3 +60,33 @@
     background: #cfc4c5;
   }
 }
+
+/* Hide scrollbars everywhere (page stays scrollable).
+   Covers html/body/#root and any nested scroll container. Never uses overflow-y:hidden. */
+html, body, #root, .page-container, * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar, #root::-webkit-scrollbar,
+.page-container::-webkit-scrollbar, *::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+html, body, #root { min-height: 100%; }
+body { overflow-x: hidden; }
+
+/* Hide scrollbars everywhere (page stays scrollable).
+   Covers html/body/#root and any nested scroll container. Never uses overflow-y:hidden. */
+html, body, #root, .page-container, * {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+html::-webkit-scrollbar, body::-webkit-scrollbar, #root::-webkit-scrollbar,
+.page-container::-webkit-scrollbar, *::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+html, body, #root { min-height: 100%; }
+body { overflow-x: hidden; }
